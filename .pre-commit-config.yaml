@@ -31,7 +31,7 @@ repos:
       - id: actionlint
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: 341e2a331ba578029e66c2e01183e7a6b5ca9ab4 # v0.24.0
+    rev: f9ea9a3fc0aa417e7aa0eef0d2477acbc75278c3 # v0.25.0
     hooks:
       - id: markdownlint-cli2-docker
 
@@ -51,7 +51,7 @@ repos:
         pass_filenames: false
 
   - repo: https://github.com/hadolint/hadolint
-    rev: 2eece55955ced00200be9729e9728cb7dacca505 # v2.15.1
+    rev: 705243a7125060530cad1a88f8b04c39934a8345 # v2.17.0
     hooks:
       - id: hadolint-docker
         name: Lint Dockerfiles
