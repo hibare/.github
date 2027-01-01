@@ -6,14 +6,14 @@ workflows:
     '.github/workflows/checks.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-node@v7.1.0'
+        - 'actions/setup-node@v7.2.0'
         - 'actions/setup-python@v7.1.0'
     '.github/workflows/rebuild-gate-dist.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-node@v7.1.0'
-        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
+        - 'actions/setup-node@v7.2.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.3.1'
     '.github/workflows/release-drafter.yml':
-        - 'release-drafter/release-drafter@v7.10.0'
+        - 'release-drafter/release-drafter@v8.0.0'
     '.github/workflows/test-docker-build.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/github-script@v9.0.0'
@@ -38,9 +38,9 @@ dependencies:
         commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
         owner_id: 44036562
         repo_id: 205262760
-    'actions/setup-node@v7.1.0':
-        ref: 'v7.1.0'
-        commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
+    'actions/setup-node@v7.2.0':
+        ref: 'v7.2.0'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
     'actions/setup-python@v7.1.0':
@@ -73,13 +73,13 @@ dependencies:
         commit: 'sha1-99012661954931238ded8c8b007157a8430204e1'
         owner_id: 5429470
         repo_id: 288487894
-    'release-drafter/release-drafter@v7.10.0':
-        ref: 'v7.10.0'
-        commit: 'sha1-978bb0b30c5ee8cdd332ced253758157150d43f0'
+    'release-drafter/release-drafter@v8.0.0':
+        ref: 'v8.0.0'
+        commit: 'sha1-219950ee989b0cc9e6515de35a006bb6686309b7'
         owner_id: 58292376
         repo_id: 139022359
-    'stefanzweifel/git-auto-commit-action@v7.2.1':
-        ref: 'v7.2.1'
-        commit: 'sha1-d0b01107b5db882071f96de5dd4b54961ea93f4c'
+    'stefanzweifel/git-auto-commit-action@v7.3.1':
+        ref: 'v7.3.1'
+        commit: 'sha1-ba8f12b1ba51822476f48735ae8e6308bd9f8be6'
         owner_id: 1080923
         repo_id: 191163758
